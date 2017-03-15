@@ -7,16 +7,16 @@ Or "comma separated values" can be opened in excel or libreOffice or even google
 
 A CSV file can represent the data of a table by separating columns of values with commas, and rows with a simple line break.
 
-    year,brand,car model,misc.,price
-    1997,Ford,E350,"ac, abs, moon",30100.00
-    1999,Chevy,"Venture", "Extended Edition",49000.00
-    1996,Jeep,Grand Cherokee,,MUST SELL!
+    id,annotation,pt-br,en-us
+    0,GameTitle,Antigos Horrores,Old Horrors
+    1,DeveloperContact,@Developerscoppio,@Developerscoppio
+    2,TestMessage,"Teste, isso e um","Test, this is one"
 
 represents this:
 
-| year | brand | Car model        | misc.              | price       |
-|------|-------|------------------|--------------------|-------------|
-| 1997 | Ford  | E350             | "ac, abs, moon"    | 30100.00    |
-| 1999 | Chevy | Venture          | "Extended Edition" | 49000.00    |
-| 1848 | Jeep  | "Grand Cherokee" |                    | "MUST SELL! |
+| id | annotation       | pt-br             | en_us             |
+|----|------------------|-------------------|-------------------|
+| 0  | GameTitle        | Antigos Horrores  | Old Horrors       |
+| 1  | DeveloperContact | @Developerscoppio | @Developerscoppio |
+| 2  | TestMessage      | Teste, isso e um  | Test, this is one |
 
