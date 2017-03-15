@@ -14,7 +14,7 @@ A CSV file can represent the data of a table by separating columns of values wit
 
 represents this:
 
-| id | annotation       | pt-br             | en_us             |
+| id | annotation       | pt-br             | en-us             |
 |----|------------------|-------------------|-------------------|
 | 0  | GameTitle        | Antigos Horrores  | Old Horrors       |
 | 1  | DeveloperContact | @Developerscoppio | @Developerscoppio |
