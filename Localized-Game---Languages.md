@@ -20,3 +20,6 @@ represents this:
 | 1  | DeveloperContact | @Developerscoppio | @Developerscoppio |
 | 2  | TestMessage      | Teste, isso e um  | Test, this is one |
 
+## Lemma and the Excel file
+
+Etodd (https://github.com/etodd/Lemma) has a bunch of scripts that read xlsx or xls, which could prove to be a good substitute in place of csv since it is easier for the common user to access it and modify it.
